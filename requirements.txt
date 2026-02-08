@@ -1,0 +1,4 @@
+python-telegram-bot==20.7
+instaloader==4.10
+instagrapi==2.0.0
+schedule==1.2.0
